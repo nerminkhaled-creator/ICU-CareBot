@@ -93,9 +93,8 @@ IR L/C/R: D2/D3/D4 · ENA/ENB: D5/D6 · IN1–IN4: D7/D8/D12/D13 · TRIG/ECHO: D
 
 ## Simulation (Wokwi)
 
-- Station circuit: https://wokwi.com/projects/477226433800464385
-- Robot circuit: https://wokwi.com/projects/478419547754100737
-
+- Station circuit: https://wokwi.com/projects/483237990995496961 
+- Robot circuit: https://wokwi.com/projects/478419547754100737  
 ## Documentation
 
 Full project slides: [`docs/ICU_CareBot_Slides.pdf`](docs/ICU_CareBot_Slides.pdf)
