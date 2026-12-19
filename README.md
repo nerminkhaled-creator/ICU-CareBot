@@ -10,12 +10,6 @@ ICU CareBot supports nursing teams by monitoring simulated vital signs for two I
 
 **Demo:** [Watch the demo video on Google Drive](https://drive.google.com/file/d/1_84_NhfncWu_tzr1cQVNOvJ4JNeasvFG/view)
 
-## Screenshots
-
-| Node-RED dashboard | Node-RED flow | Telegram bot |
-|---|---|---|
-| ![Dashboard](images/dashboard.png) | ![Flow](images/node-red-flow.png) | ![Telegram](images/telegram-bot.png) |
-
 ## System overview
 
 The project has two independent paths (no wireless link between them in this prototype):
