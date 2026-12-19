@@ -9,7 +9,6 @@ ICU CareBot supports nursing teams by monitoring simulated vital signs for two I
 ## 🎬 Demo video
 
 **Demo:** [Watch the demo video on Google Drive](https://drive.google.com/file/d/1_84_NhfncWu_tzr1cQVNOvJ4JNeasvFG/view)
-
 ## System overview
 
 The project has two independent paths (no wireless link between them in this prototype):
