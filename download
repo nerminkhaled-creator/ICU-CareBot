@@ -1,0 +1,7 @@
+secrets.h
+*.zip
+.DS_Store
+Thumbs.db
+# Node-RED credentials (Telegram bot token etc.)
+flows_cred.json
+*_cred.json
